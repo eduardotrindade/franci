@@ -62,32 +62,38 @@ const HomePage = () => {
     {
       title: 'Reiki',
       description: 'Técnica de canalização de energia universal para promover equilíbrio físico, mental e emocional.',
-      icon: 'ri-hand-heart-line'
+      icon: 'ri-hand-heart-line',
+      image: 'https://images.unsplash.com/photo-1518241353330-0f7941c2d9b5?auto=format&fit=crop&w=400&q=80'
     },
     {
       title: 'Cinesiologia Aplicada',
       description: 'Método que utiliza testes musculares para identificar desequilíbrios e promover a autocura.',
-      icon: 'ri-body-scan-line'
+      icon: 'ri-body-scan-line',
+      image: 'https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=400&q=80'
     },
     {
       title: 'Barras de Access',
       description: '32 pontos na cabeça que, quando tocados, liberam limitações e crenças armazenadas.',
-      icon: 'ri-mental-health-line'
+      icon: 'ri-mental-health-line',
+      image: 'https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=400&q=80'
     },
     {
       title: 'Aconselhamento Transpessoal',
       description: 'Abordagem terapêutica que integra aspectos psicológicos e espirituais do ser.',
-      icon: 'ri-heart-pulse-line'
+      icon: 'ri-heart-pulse-line',
+      image: 'https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=400&q=80'
     },
     {
       title: 'Fitoenergética',
       description: 'Uso de essências florais e plantas para harmonização energética e emocional.',
-      icon: 'ri-leaf-line'
+      icon: 'ri-leaf-line',
+      image: 'https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=400&q=80'
     },
     {
       title: 'Terapias Integrativas',
       description: 'Combinação de técnicas holísticas personalizadas para cada necessidade individual.',
-      icon: 'ri-sparkling-line'
+      icon: 'ri-sparkling-line',
+      image: 'https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=400&q=80'
     }
   ];
 
@@ -191,8 +197,8 @@ const HomePage = () => {
                 key={index}
                 className="group bg-stone-50 hover:bg-teal-50 rounded-2xl p-8 transition-all duration-300 hover:shadow-lg cursor-pointer"
               >
-                <div className="w-14 h-14 flex items-center justify-center bg-teal-100 group-hover:bg-teal-200 rounded-xl mb-6 transition-colors">
-                  <i className={`${therapy.icon} text-2xl text-teal-600`}></i>
+                <div className="w-16 h-16 rounded-2xl overflow-hidden shadow-md mb-6 border-2 border-teal-200">
+                  <img src={therapy.image} alt={therapy.title} className="w-full h-full object-cover" />
                 </div>
                 <h3 className="font-serif text-xl text-stone-800 mb-3">{therapy.title}</h3>
                 <p className="text-stone-600 text-sm leading-relaxed">{therapy.description}</p>
@@ -319,7 +325,8 @@ const HomePage = () => {
                 title: 'Meditando com Cores',
                 description: 'Uma meditação guiada utilizando a visualização de cores para promover relaxamento profundo e equilíbrio dos chakras. Ideal para momentos de estresse.',
                 duration: '10 min',
-                category: 'Meditação'
+                category: 'Meditação',
+                thumbnail: 'https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=600&q=80'
               },
               {
                 id: 'relaxamento-jacobson',
@@ -327,7 +334,8 @@ const HomePage = () => {
                 title: 'Relaxamento Progressivo de Jacobson',
                 description: 'Técnica cientificamente comprovada de relaxamento muscular progressivo. Perfeita para aliviar tensões físicas e mentais acumuladas.',
                 duration: '7 min',
-                category: 'Relaxamento'
+                category: 'Relaxamento',
+                thumbnail: 'https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=600&q=80'
               },
               {
                 id: 'meditando-mandalas',
@@ -335,7 +343,8 @@ const HomePage = () => {
                 title: 'Meditando com Mandalas',
                 description: 'Meditação contemplativa com mandalas para acalmar a mente, desenvolver foco e despertar a criatividade interior.',
                 duration: '9 min',
-                category: 'Meditação'
+                category: 'Meditação',
+                thumbnail: 'https://images.unsplash.com/photo-1518241353330-0f7941c2d9b5?auto=format&fit=crop&w=600&q=80'
               },
               {
                 id: 'luz-leveza',
@@ -343,7 +352,8 @@ const HomePage = () => {
                 title: 'Luz e Leveza',
                 description: 'Meditação para conectar-se com a luz interior, liberando peso emocional e cultivando sensação de leveza e paz.',
                 duration: '8 min',
-                category: 'Meditação'
+                category: 'Meditação',
+                thumbnail: 'https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=600&q=80'
               },
               {
                 id: 'eu-outros',
@@ -351,7 +361,8 @@ const HomePage = () => {
                 title: 'Eu e os Outros',
                 description: 'Reflexão guiada sobre relacionamentos interpessoais, limites saudáveis e a importância do autoconhecimento nas relações.',
                 duration: '17 min',
-                category: 'Reflexão'
+                category: 'Reflexão',
+                thumbnail: 'https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=600&q=80'
               },
               {
                 id: 'balanceamento',
@@ -359,27 +370,27 @@ const HomePage = () => {
                 title: 'Balanceamento Muscular',
                 description: 'Técnica de cinesiologia para equilibrar a energia do corpo através de movimentos conscientes e respiração.',
                 duration: '12 min',
-                category: 'Técnica'
+                category: 'Técnica',
+                thumbnail: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80'
               }
             ].map((video, index) => (
               <div 
                 key={index}
                 className="group bg-stone-50 rounded-2xl overflow-hidden hover:shadow-lg transition-all duration-300"
               >
-                <div className="relative aspect-video bg-stone-200">
-                  <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-teal-600 to-teal-800">
-                    <div className="text-center text-white">
-                      <i className="ri-play-circle-line text-5xl mb-2 opacity-80"></i>
-                      <p className="text-sm opacity-70">{video.duration}</p>
-                    </div>
+                <div className="relative aspect-video bg-stone-200 overflow-hidden">
+                  <img src={video.thumbnail} alt={video.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                  <div className="absolute inset-0 bg-black/30 group-hover:bg-black/40 transition-colors"></div>
+                  <div className="absolute bottom-3 right-3 bg-black/70 text-white text-xs px-2 py-1 rounded">
+                    {video.duration}
                   </div>
                   <a 
                     href="https://www.youtube.com/@francieletrindade303" 
                     target="_blank" 
                     rel="noopener noreferrer"
-                    className="absolute inset-0 flex items-center justify-center bg-black/0 hover:bg-black/20 transition-colors cursor-pointer"
+                    className="absolute inset-0 flex items-center justify-center cursor-pointer"
                   >
-                    <div className="w-16 h-16 flex items-center justify-center bg-white/90 rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+                    <div className="w-16 h-16 flex items-center justify-center bg-white/90 rounded-full shadow-lg group-hover:scale-110 transition-transform">
                       <i className="ri-play-fill text-2xl text-teal-600"></i>
                     </div>
                   </a>
