@@ -122,36 +122,7 @@ const HomePage = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-stone-50">
-      {/* Navigation */}
-      <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled ? 'bg-white/95 backdrop-blur-md shadow-sm' : 'bg-transparent'}`}>
-        <div className="max-w-7xl mx-auto px-6 py-4">
-          <div className="flex items-center justify-between">
-            <a href="#inicio" className="flex items-center gap-3">
-              <Logo className="h-12 w-auto" showSubtitle={true} />
-            </a>
-            <div className="hidden md:flex items-center gap-8">
-              {['Início', 'Terapias', 'Sobre', 'Benefícios', 'FAQ', 'Contato'].map((item) => (
-                <a 
-                  key={item} 
-                  href={`#${item.toLowerCase()}`}
-                  className={`text-sm font-medium transition-colors hover:text-teal-600 ${isScrolled ? 'text-stone-700' : 'text-white/90'}`}
-                >
-                  {item}
-                </a>
-              ))}
-            </div>
-            <a 
-              href="#contato" 
-              className="hidden md:flex items-center gap-2 bg-teal-600 hover:bg-teal-700 text-white px-5 py-2.5 rounded-full text-sm font-medium transition-all whitespace-nowrap cursor-pointer"
-            >
-              <i className="ri-calendar-line"></i>
-              Agendar Sessão
-            </a>
-          </div>
-        </div>
-      </nav>
-
+    <div className="min-h-screen bg-[#FDFBF7]">
       {/* Hero Section */}
       <section id="inicio" className="relative min-h-screen flex items-center">
         <div className="absolute inset-0">
