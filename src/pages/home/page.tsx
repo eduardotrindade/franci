@@ -92,10 +92,10 @@ const HomePage = () => {
   ];
 
   const benefits = [
-    { title: 'Redução do Estresse', description: 'Técnicas que promovem relaxamento profundo e paz interior', icon: 'ri-rest-time-line' },
-    { title: 'Equilíbrio Emocional', description: 'Harmonização das emoções e sentimentos', icon: 'ri-emotion-happy-line' },
-    { title: 'Autoconhecimento', description: 'Jornada de descoberta e conexão consigo mesmo', icon: 'ri-user-heart-line' },
-    { title: 'Bem-estar Integral', description: 'Cuidado do corpo, mente e espírito', icon: 'ri-heart-3-line' }
+    { title: 'Redução do Estresse', description: 'Técnicas que promovem relaxamento profundo e paz interior', image: 'https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=300&q=80' },
+    { title: 'Equilíbrio Emocional', description: 'Harmonização das emoções e sentimentos', image: 'https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=300&q=80' },
+    { title: 'Autoconhecimento', description: 'Jornada de descoberta e conexão consigo mesmo', image: 'https://images.unsplash.com/photo-1518241353330-0f7941c2d9b5?auto=format&fit=crop&w=300&q=80' },
+    { title: 'Bem-estar Integral', description: 'Cuidado do corpo, mente e espírito', image: 'https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=300&q=80' }
   ];
 
   const faqs = [
@@ -460,8 +460,8 @@ const HomePage = () => {
                 key={index}
                 className="bg-teal-700/50 backdrop-blur-sm rounded-2xl p-8 text-center hover:bg-teal-700 transition-all duration-300"
               >
-                <div className="w-16 h-16 flex items-center justify-center bg-amber-400 rounded-full mx-auto mb-6">
-                  <i className={`${benefit.icon} text-2xl text-teal-900`}></i>
+                <div className="w-20 h-20 rounded-full overflow-hidden border-2 border-amber-400 mx-auto mb-6 shadow-md">
+                  <img src={benefit.image} alt={benefit.title} className="w-full h-full object-cover" />
                 </div>
                 <h3 className="font-serif text-xl text-white mb-3">{benefit.title}</h3>
                 <p className="text-teal-100 text-sm">{benefit.description}</p>
@@ -485,20 +485,20 @@ const HomePage = () => {
           </div>
           <div className="grid md:grid-cols-4 gap-8">
             {[
-              { step: '01', title: 'Contato Inicial', description: 'Entre em contato para conversarmos sobre suas necessidades', icon: 'ri-chat-smile-3-line' },
-              { step: '02', title: 'Avaliação', description: 'Na primeira sessão, fazemos uma avaliação completa', icon: 'ri-search-eye-line' },
-              { step: '03', title: 'Tratamento', description: 'Aplicamos as terapias mais adequadas para você', icon: 'ri-hand-heart-line' },
-              { step: '04', title: 'Transformação', description: 'Acompanhamos sua evolução e ajustamos o tratamento', icon: 'ri-sparkling-2-line' }
+              { step: '01', title: 'Contato Inicial', description: 'Entre em contato para conversarmos sobre suas necessidades', image: 'https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=300&q=80' },
+              { step: '02', title: 'Avaliação', description: 'Na primeira sessão, fazemos uma avaliação completa', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=300&q=80' },
+              { step: '03', title: 'Tratamento', description: 'Aplicamos as terapias mais adequadas para você', image: 'https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=300&q=80' },
+              { step: '04', title: 'Transformação', description: 'Acompanhamos sua evolução e ajustamos o tratamento', image: 'https://images.unsplash.com/photo-1518241353330-0f7941c2d9b5?auto=format&fit=crop&w=300&q=80' }
             ].map((item, index) => (
               <div key={index} className="relative">
                 <div className="text-6xl font-serif text-teal-100 mb-4">{item.step}</div>
-                <div className="w-12 h-12 flex items-center justify-center bg-teal-100 rounded-xl mb-4">
-                  <i className={`${item.icon} text-xl text-teal-600`}></i>
+                <div className="w-16 h-16 rounded-2xl overflow-hidden shadow-md mb-4 border-2 border-teal-200">
+                  <img src={item.image} alt={item.title} className="w-full h-full object-cover" />
                 </div>
                 <h3 className="font-serif text-xl text-stone-800 mb-2">{item.title}</h3>
                 <p className="text-stone-600 text-sm">{item.description}</p>
                 {index < 3 && (
-                  <div className="hidden md:block absolute top-8 right-0 w-1/2 border-t-2 border-dashed border-teal-200"></div>
+                  <div className="hidden md:block absolute top-12 right-0 w-1/2 border-t-2 border-dashed border-teal-200"></div>
                 )}
               </div>
             ))}
